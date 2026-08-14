@@ -1,0 +1,10 @@
+venv/
+.venv/
+index/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# BGE 模型约 200MB，不入库；克隆仓库后按项目 README 手动下载
+models/bge-small-zh-v1.5/

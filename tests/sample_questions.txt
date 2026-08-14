@@ -1,0 +1,6 @@
+5QI 上行速率为什么会算成 5164 Mbps？
+大表改 DDL 之前为什么要先删分区？
+stat 表改造前后怎么验收数据一致性？
+HDFS 小文件怎么诊断和合并？
+Hive 同步 Doris 失败 no partition 怎么解决？
+怎么把 Hive 数据同步到 GP 数据库？
