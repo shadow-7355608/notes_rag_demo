@@ -43,7 +43,7 @@ def search(question: str, top_k: int = TOP_K) -> list[dict]:
 
 def main() -> None:
     if len(sys.argv) < 2:
-        question = "5QI 上行速率为什么会虚高？"
+        question = "弱成功机制怎么配置？"
     else:
         question = " ".join(sys.argv[1:])
 
